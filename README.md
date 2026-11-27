@@ -113,7 +113,6 @@ The bass row shows its scale degrees, as in the interval analysis.
 Limitations
 Chorales load from the music21 corpus only.
 Scores must have four parts in soprano, alto, tenor, bass order, and the bass must contain a key signature.
-Scale degrees ignore accidentals, so F4 and F#4 are both degree 4 in C major.
 Intervals show size only, not quality, so major and minor thirds are both labeled 3.
 Compound intervals are reduced, and different pitches on the same scale degree are labeled 8, even when they are not a true octave apart.
 The analysis uses one key for the whole chorale, so modulations are not tracked.
